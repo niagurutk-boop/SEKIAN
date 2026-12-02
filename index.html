@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Petualangan Mengenal Anggota Keluargaku - TK Fajar Ilahi Batu Aji</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Bilah Navigasi Atas -->
+  <header class="top-bar" id="topBar" style="display: none;">
+    <button class="btn-nav btn-home" onclick="goHome()" aria-label="Beranda">🏠 Beranda</button>
+    <div class="progress-badge" id="progressBadge">⭐ Bintangku: <span id="starCount">0</span></div>
+    <button class="btn-nav btn-sound" id="soundToggleTop" onclick="toggleAudio()" aria-label="Suara">🔊 Suara: ON</button>
+  </header>
+
+  <main class="app-container">
+    <!-- 1. HALAMAN PEMBUKA -->
+    <section id="page-home" class="page active">
+      <div class="school-badge">🏫 TK Fajar Ilahi Batu Aji</div>
+      <h1 class="main-title">Petualangan Mengenal<br><span>Anggota Keluargaku</span></h1>
+      
+      <div class="hero-illustration" id="heroFamilyArt">
+        <!-- Ilustrasi SVG Keluarga Ceria akan dimuat otomatis oleh JS -->
+      </div>
+
+      <div class="home-controls">
+        <button class="btn-primary btn-bounce" onclick="startAdventure()">🚀 MULAI BELAJAR</button>
+        <div class="secondary-home-btns">
+          <button class="btn
